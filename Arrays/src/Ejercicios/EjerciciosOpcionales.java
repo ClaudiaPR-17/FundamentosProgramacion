@@ -1,9 +1,13 @@
 package Ejercicios;
 
+import java.util.Scanner;
+
 public class EjerciciosOpcionales {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
+		
+		Scanner lector = new Scanner(System.in);
 		
 		/*
 		 * Ejercicio 1
@@ -11,16 +15,117 @@ public class EjerciciosOpcionales {
 		a continuación lo inicialice con valores aleatorios (del 1 al 10) y posteriormente muestre 
 		en pantalla cada elemento del vector junto con su cuadrado y su cubo.
 		
+		*/
+		/*
+		System.out.println("------------EJERCICIO 1---------------");
+		
+		int vector_numeros[]=new int [10];
+		
+		//vamos a recorrer la array para asignarle números aleatorios:
+		for(int i=0;i<vector_numeros.length;i++) {
+			//math.random da decimal entre 0.0 y 1.0, lo vamos a multiplicar por 10, transformarlo en int y sumarle 1:
+			vector_numeros[i]=(int) (Math.random() * 10+1);
+			
+			//ahora vamos a mostrar de cada uno su cuadrado y su cubo
+			int cuadrado=vector_numeros[i]*vector_numeros[i];
+			int cubo=vector_numeros[i]*vector_numeros[i]*vector_numeros[i];
+			
+			System.out.println("-----------------Casilla "+(i+1)+"="+vector_numeros[i]+"----------------------");
+			System.out.println("Cuadrado:"+cuadrado);
+			System.out.println("Cubo:"+cubo);
+			System.out.println("--------------------------------------------------");
+			
+			
+		}
+		
+		
+		
+		/*
+		
 		Ejercicio 2
 		Crear un vector de 5 elementos de cadenas de caracteres, 
 		inicializa el vector con datos leídos por el teclado. 
-		Copia los elementos del vector en otro vector pero en orden inverso, y muéstralo por la pantalla.
+		Copia los elementos del vector en otro vector pero en orden inverso, y muéstralo por la pantalla.*/
+		/*
+		System.out.println("------------EJERCICIO 2---------------");
+		
+		String array1[]=new String [5];
+	
+		String array2[]=new String[5];
+		
+		for (int i=0;i<array1.length;i++) {
+			System.out.println("Usuario, escribe un caracter:");
+			array1[i]=lector.next();
+		}
+		int i=0;
+		//almacenamos datos a la inversa en array2:
+		for (int a=4;a>=0;a--) {
+			array2[a]=array1[i];
+			i++;
+		}
+		
+		System.out.println("-------------Array 1-----------------");
+		
+		for (i=0;i<array1.length;i++) {
+			System.out.println(array1[i]);
+		}
+	
+		System.out.println("-------------Array 2-----------------");
+		
+		for (i=0;i<array2.length;i++) {
+			System.out.println(array2[i]);
+		}
+		
+		/*
+		 * VERSION OPTIMIZADA/CORRECCION:
+		 * 	String[] array1 = new String[5];
+			String[] array2 = new String[5];
+			
+			for (int i = 0; i < array1.length; i++) {
+			    System.out.println("Usuario, escribe un caracter:");
+			    array1[i] = lector.next();
+			}
+			
+			for (int i = 0; i < array1.length; i++) {
+			    array2[i] = array1[array1.length - 1 - i];
+			}
+			
+			System.out.println("-------------Array 1-----------------");
+			for (String elem : array1) {
+			    System.out.println(elem);
+			}
+			
+			System.out.println("-------------Array 2-----------------");
+			for (String elem : array2) {
+			    System.out.println(elem);
+			}
+		 */
+	
+		
+		/*
 		
 		Ejercicio 3
 		Se quiere realizar un programa que lea por teclado las 5 notas obtenidas por un alumno 
 		(comprendidas entre 0 y 10). A continuación debe mostrar todas las notas, la nota media,
-		 la nota más alta que ha sacado y la menor.
+		 la nota más alta que ha sacado y la menor.*/
 		
+		System.out.println("------------EJERCICIO 3---------------");
+		
+		float notas[]=new float[5];
+		
+		for(int a=0;a<notas.length;a++) {
+			System.out.println("Ingrese su nota:");
+			notas[a]=lector.nextFloat();
+		}
+		
+		for (float elem : notas) {
+			System.out.println(elem);
+		}
+		//calculamos la media:
+		float media=(notas[0]+notas[1]+notas[2]+notas[3]+notas[4])/5;
+		System.out.println("Media:"+media);
+		
+		/*		
 		Ejercicio 4
 		Programa que declare un vector de diez elementos enteros y pida números para rellenarlo hasta que 
 		se llene el vector o se introduzca un número negativo. Entonces se debe imprimir el vector
@@ -57,6 +162,8 @@ public class EjerciciosOpcionales {
 			-Se lee una temperatura por teclado y se muestran los días cuya temperatura máxima coincide con ella. si no existe ningún día se muestra un mensaje de información.
 	 */
 
+		
+			lector.close();
 	}
 
 }
