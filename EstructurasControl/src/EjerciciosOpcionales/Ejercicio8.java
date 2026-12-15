@@ -42,7 +42,7 @@ public class Ejercicio8 {
 			double altura=lector.nextDouble();
 			
 			//hacemos el cálculo:
-			double resultado=base*altura;
+			double resultado=base*altura/2.0;
 			System.out.println("El área del triánmgulo es:"+resultado);
 			
 			
@@ -51,16 +51,12 @@ public class Ejercicio8 {
 			System.out.println("Indicame el radio del círculo:");
 			double radio=lector.nextDouble();
 			
-			double resultado=radio*radio;
+			double resultado=Math.PI*radio*radio;
 			System.out.println("El área del círculo es:"+resultado);
 			
 			
 		}
 			
-			
-		
-		
-		
 		lector.close();
 	}
 
