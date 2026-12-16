@@ -107,30 +107,79 @@ public class EjerciciosOpcionales {
 		Ejercicio 3
 		Se quiere realizar un programa que lea por teclado las 5 notas obtenidas por un alumno 
 		(comprendidas entre 0 y 10). A continuación debe mostrar todas las notas, la nota media,
-		 la nota más alta que ha sacado y la menor.*/
+		 la nota más alta que ha sacado y la menor.
 		
 		System.out.println("------------EJERCICIO 3---------------");
 		
 		float notas[]=new float[5];
+		float max=notas[0];
+		float min=notas[0];
 		
 		for(int a=0;a<notas.length;a++) {
+		        
 			System.out.println("Ingrese su nota:");
 			notas[a]=lector.nextFloat();
+			
+			//vamos registrando las maximas y las minimas
+			
+			if (a == 0) {
+		        max = notas[a];
+		        min = notas[a];
+		    } else {
+		        if (notas[a] > max) {
+		            max = notas[a];
+		        }
+		        if (notas[a] < min) {
+		            min = notas[a];
+		        }
+		    }	
 		}
 		
 		for (float elem : notas) {
 			System.out.println(elem);
 		}
 		//calculamos la media:
-		float media=(notas[0]+notas[1]+notas[2]+notas[3]+notas[4])/5;
+		float media=(notas[0]+notas[1]+notas[2]+notas[3]+notas[4])/notas.length;
 		System.out.println("Media:"+media);
+		
+		System.out.println("Nota más alta:"+max);
+		System.out.println("Nota más baja:"+min);
+		
+		*/
 		
 		/*		
 		Ejercicio 4
 		Programa que declare un vector de diez elementos enteros y pida números para rellenarlo hasta que 
 		se llene el vector o se introduzca un número negativo. Entonces se debe imprimir el vector
 		 (sólo los elementos introducidos).
+		 */
 		 
+		 System.out.println("------------EJERCICIO 4---------------");
+		 
+		 
+		
+		 int enteros[]=new int[10];
+		 
+		 for(int i=0;i<enteros.length;i++) {
+			 System.out.println("Introduzca un número positivo:");
+			 enteros[i]=lector.nextInt();
+			 
+			 //si es negativo el programa para:
+			 if(enteros[i]<0) {
+				 i=enteros.length;
+			 }	 
+		 }
+		 
+		 for (int elem:enteros) {
+			 System.out.println(elem);
+		 }
+		 
+		 
+		 
+		 
+		 
+		 
+		/* 
 		Ejercicio 5
 		Hacer un programa que inicialice un vector de números con valores aleatorios, y posterior ordene los 
 		elementos de menor a mayor.
