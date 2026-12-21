@@ -109,7 +109,7 @@ public class EjerciciosOpcionales {
 		(comprendidas entre 0 y 10). A continuación debe mostrar todas las notas, la nota media,
 		 la nota más alta que ha sacado y la menor.*/
 		
-		System.out.println("------------EJERCICIO 3---------------");
+		/*System.out.println("------------EJERCICIO 3---------------");
 		
 		float notas[]=new float[5];
 		
@@ -122,16 +122,38 @@ public class EjerciciosOpcionales {
 			System.out.println(elem);
 		}
 		//calculamos la media:
-		float media=(notas[0]+notas[1]+notas[2]+notas[3]+notas[4])/5;
+		float media=(notas[0]+notas[1]+notas[2]+notas[3]+notas[4])/notas.length;
 		System.out.println("Media:"+media);
-		
+		*/
 		/*		
 		Ejercicio 4
 		Programa que declare un vector de diez elementos enteros y pida números para rellenarlo hasta que 
 		se llene el vector o se introduzca un número negativo. Entonces se debe imprimir el vector
-		 (sólo los elementos introducidos).
+		 (sólo los elementos introducidos).*/
 		 
-		Ejercicio 5
+		 System.out.println("------------EJERCICIO 4---------------");
+		 
+		 int num[]=new int [10];
+		 int cont=0;
+		 
+		 for(int i=0;i<num.length;i++) {
+			 System.out.println("Ingrese un número entero:");
+			 int valor=lector.nextInt();
+			 //si es un numero negativo borramos la casilla y aturamos el recorrido
+			 
+			 if(valor<0) {
+				 break;	//sale enseguida sin guardar	 
+			 }
+			 
+			 num[i]=valor;
+			 cont++;
+		 }
+		 
+		 for(int i = 0; i < cont; i++) {
+			 System.out.println(num[i]);
+		 }
+		 
+		/*Ejercicio 5
 		Hacer un programa que inicialice un vector de números con valores aleatorios, y posterior ordene los 
 		elementos de menor a mayor.
 		
