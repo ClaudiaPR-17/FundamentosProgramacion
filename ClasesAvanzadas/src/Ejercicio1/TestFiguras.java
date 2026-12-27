@@ -16,6 +16,9 @@ public class TestFiguras {
 		System.out.println(a.posicion());
 		System.out.println(b.posicion());
 		
+		Figura misteri = new Circulo(5, 5, 3);
+		System.out.println(misteri.posicion());
+		
 	}
 
 }
