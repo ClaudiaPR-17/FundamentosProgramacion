@@ -1,0 +1,60 @@
+[33mcommit c2bbd99127593d3ad8da1835a3c3f4a9b104adf3[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mClaBranch[m[33m, [m[1;31morigin/ClaBranch[m[33m)[m
+Author: ClaudiaPR-17 <claudiaprats94@gmail.com>
+Date:   Sun Dec 27 12:14:44 2026 +0100
+
+    Consolidación de POO con apuntes
+
+[33mcommit f6b0e5f3a89f052574af01f68cae4f838c7a0fef[m
+Author: ClaudiaPR-17 <claudiaprats94@gmail.com>
+Date:   Tue Dec 22 11:46:40 2026 +0100
+
+    Empiezo ClasesAvanzadas
+
+[33mcommit 6530d31c81f6e47b78783d49526f0589a040f218[m
+Author: ClaudiaPR-17 <claudiaprats94@gmail.com>
+Date:   Tue Dec 22 10:20:15 2026 +0100
+
+    Ejercicios POO. Obligatorios terminados. Ejercicio 1 opcional empezado. (total ejercicios hechos=21.5)
+
+[33mcommit 1c911fb99a4629223e9bde0bfe5bed98bec6f33a[m
+Merge: 7281a03 37ff902
+Author: ClaudiaPR-17 <claudiaprats94@gmail.com>
+Date:   Mon Dec 21 11:07:59 2026 +0100
+
+    Resuelvo conflictos
+
+[33mcommit 7281a039a7db261ebbf442873fb1b1ca9c1769b5[m
+Author: ClaudiaPR-17 <claudiaprats94@gmail.com>
+Date:   Mon Dec 21 11:03:06 2026 +0100
+
+    Ejercicios opcionales Estructuras Iterativas+Arrays. Total 20 hechos
+
+[33mcommit 37ff9025da5bdc7b334483834456114282ebfa85[m
+Author: ClaudiaPR-17 <claudiaprats94@gmail.com>
+Date:   Wed Dec 16 12:05:20 2026 +0100
+
+    Ejercicios completados Estructuras Iterativas+Arrays+POO= 14 (estructuras de control todos completos)
+
+[33mcommit 739942c0cd7adf21fa5c358fa57650cf7613a328[m
+Author: ClaudiaPR-17 <claudiaprats94@gmail.com>
+Date:   Tue Dec 15 11:49:09 2026 +0100
+
+    Empezamos los ejercicios de POO
+
+[33mcommit ef3c0f258a49ccea596f5e1dc85d534db93d1c5f[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: ClaudiaPR-17 <claudiaprats94@gmail.com>
+Date:   Tue Dec 15 10:34:04 2026 +0100
+
+    Ejercicios escructuras de control + ARRAYS=14,5 en total (estructuras de seleccion finalizadas)
+
+[33mcommit 22e5e0cb26b4a62d4627d77185800845ed3a9e29[m
+Author: ClaudiaPR-17 <claudiaprats94@gmail.com>
+Date:   Mon Dec 14 10:49:04 2026 +0100
+
+    Ejercicios opcionales totales (Estructuras de control+Arrays)=12,5
+
+[33mcommit 1404ceb05777e287fb1056817e1abafcda794f4b[m[33m ([m[1;32mmain[m[33m)[m
+Author: ClaudiaPR-17 <claudiaprats94@gmail.com>
+Date:   Sun Dec 13 22:38:40 2026 +0100
+
+    Estructuras de control i Arrays
