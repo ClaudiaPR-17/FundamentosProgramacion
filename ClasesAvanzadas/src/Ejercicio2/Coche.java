@@ -6,8 +6,8 @@ public class Coche extends Vehiculo{
 	private String matricula;
 	private int caballos;
 	
-	public Coche(String marca,String modelo,int velocidadMax, int capPersonas, int numeroPuertas, String matricula) {
-		super(marca,modelo,velocidadMax,capPersonas);
+	public Coche(String marca,String modelo,int velocidadMax, int capPasajeros, int numeroPuertas, String matricula) {
+		super(marca,modelo,velocidadMax,capPasajeros);
 		this.numeroPuertas=numeroPuertas;
 		this.matricula=matricula;
 	}
