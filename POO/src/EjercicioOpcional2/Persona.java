@@ -19,9 +19,13 @@ public class Persona {
 	private String nombre="";
 	private int edad=0;
 	private String dni;
-	private char sexo='h';
+	private char sexo='H';
 	private double peso=0.0;
+	private double altura=0.0;
 	private static final String LETRAS = "TRWAGMYFPDXBNJZSQVHLCKE";
+	private static final int BAJO_PESO = -1;
+	private static final int PESO_IDEAL = 0;
+	private static final int SOBREPESO = 1;
 	
 	/*
 	 * Se implantaran varios constructores:
@@ -33,20 +37,23 @@ public class Persona {
 	
 	public Persona () {
 		//por defecto
+		this.dni=generaDNI();
 	}
 	
 	public Persona (String nombre,int edad,char sexo) {
 		this.nombre=nombre;
 		this.edad=edad;
-		this.sexo=sexo;
+		this.sexo=comprobarSexo(sexo);
+		this.dni=generaDNI();
 	}
 	
-	public Persona (String nombre,int edad,String dni,char sexo,double peso) {
+	public Persona (String nombre,int edad,char sexo,double peso,double altura) {
 		this.nombre=nombre;
 		this.edad=edad;
 		this.dni=generaDNI();
-		this.sexo=sexo;
+		this.sexo=comprobarSexo(sexo);
 		this.peso=peso;
+		this.altura=altura;
 	}
 	
 	/*Los métodos que se implementaran son:
@@ -84,6 +91,9 @@ public class Persona {
 	public double getPeso() {
 		return this.peso;
 	}
+	public double getAltura() {
+		return this.altura;
+	}
 	
 	//setters:
 		public void setNombre(String nombre) {
@@ -98,13 +108,52 @@ public class Persona {
 		public void setPeso(double peso) {
 			this.peso=peso;
 		}
+		public void setAltura(double altura) {
+			this.altura=altura;
+		}
 
+	//calcular IMC:
+		
+		public int calcularIMC() {
+			double imc= peso/(altura*altura);
+			if (imc<20) {
+				return BAJO_PESO;
+			}else if(imc>25) {
+				return SOBREPESO;
+			}else {
+				return PESO_IDEAL;
+			}
+		}
+		
+		public void mostrarIMC(Persona p) {
+		    if (p.getAltura() == 0) {
+		        System.out.println("No se puede calcular: falta la altura");
+		    } else {
+		        int resultado = p.calcularIMC();
+		        if(resultado==0) {
+		        	System.out.println("Esta en su peso ideal.");
+		        } else if(resultado==1) {
+		        	System.out.println("Tiene sobrepeso.");
+		        }else {
+		        	System.out.println("Está por debajo de su peso");
+		        }
+		       }
+		        
+		}
 	//metodo mayor de edad:
 		public boolean esMayordeEdad() {
 			if(edad>=18) {
 				return true; 
 			}else {
 				return false;
+			}
+		}
+		
+		public void mostrarEdad() {
+			if(esMayordeEdad()) {
+				System.out.println("Es mayor de edad.");
+			} else {
+				System.out.println("No es mayor de edad.");
 			}
 		}
 	
@@ -121,7 +170,7 @@ public class Persona {
 	//metodo toString:
 		
 		public String toString() {
-			return "Nombre:"+nombre+" //Edad:"+edad+" //DNI:"+dni+" //Sexo:"+sexo+" //Peso:"+peso;
+			return "Nombre:"+nombre+" //Edad:"+edad+" //DNI:"+dni+" //Sexo:"+sexo+" //Peso:"+peso+" //Altura:"+altura;
 		}
 		
 	//metodo DNI:
